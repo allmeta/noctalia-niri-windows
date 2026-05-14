@@ -1,5 +1,7 @@
 # Niri Windows
 
+![preview](preview.png)
+
 A Noctalia bar widget that adds a **graphical workspace layout** minimap mode to the standard workspaces widget. Port of [`waybar-niri-windows`](https://github.com/calico32/waybar-niri-windows) to Noctalia.
 
 When **Show workspace layout** is enabled, each workspace on the current screen is rendered as a tiny minimap of its windows — tiled columns scaled to their actual proportions, plus a floating overlay. Click a tile to focus, middle-click to close, right-click for a menu.
