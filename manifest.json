@@ -5,7 +5,7 @@
   "minNoctaliaVersion": "4.6.6",
   "author": "thomasdasd",
   "license": "MIT",
-  "repository": "https://github.com/noctalia-dev/noctalia-plugins",
+  "repository": "https://github.com/allmeta/noctalia-niri-windows",
   "description": "Workspace widget clone with an added graphical window-layout minimap mode for Niri.",
   "tags": ["Bar", "Niri"],
   "entryPoints": {
