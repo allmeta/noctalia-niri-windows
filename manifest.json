@@ -1,0 +1,49 @@
+{
+  "id": "niri-windows",
+  "name": "Niri Windows",
+  "version": "0.1.0",
+  "minNoctaliaVersion": "4.6.6",
+  "author": "thomasdasd",
+  "license": "MIT",
+  "repository": "https://github.com/noctalia-dev/noctalia-plugins",
+  "description": "Workspace widget clone with an added graphical window-layout minimap mode for Niri.",
+  "tags": ["Bar", "Niri"],
+  "entryPoints": {
+    "main": "Main.qml",
+    "barWidget": "BarWidget.qml",
+    "settings": "Settings.qml"
+  },
+  "dependencies": {
+    "plugins": []
+  },
+  "metadata": {
+    "defaultSettings": {
+      "labelMode": "index",
+      "fontWeight": "bold",
+      "hideUnoccupied": false,
+      "followFocusedScreen": false,
+      "characterCount": 3,
+      "pillSize": 0.7,
+      "showApplications": false,
+      "showApplicationsHover": false,
+      "showLayout": true,
+      "showLabelsOnlyWhenOccupied": false,
+      "colorizeIcons": false,
+      "unfocusedIconsOpacity": 0.55,
+      "groupedBorderOpacity": 0.4,
+      "enableScrollWheel": true,
+      "iconScale": 0.75,
+      "focusedColor": "primary",
+      "occupiedColor": "secondary",
+      "emptyColor": "outline",
+      "showBadge": true,
+      "layoutWorkspaceWidthScale": 1.0,
+      "layoutMinimumTileSize": 2,
+      "layoutTileSpacing": 1,
+      "layoutFloatingPosition": "right",
+      "layoutShowFloating": "auto",
+      "layoutFocusedTileColor": "primary",
+      "layoutUnfocusedTileColor": "outline"
+    }
+  }
+}

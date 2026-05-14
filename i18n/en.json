@@ -1,0 +1,43 @@
+{
+  "menu": {
+    "settings": "Widget settings"
+  },
+  "common": {
+    "left": "Left",
+    "right": "Right"
+  },
+  "settings": {
+    "show-layout": {
+      "label": "Show workspace layout",
+      "desc": "Render a minimap of windows in each workspace (Niri only).",
+      "niri-only": "Layout mode requires Niri."
+    },
+    "layout-min-tile": {
+      "label": "Minimum tile size",
+      "desc": "Smallest size (in pixels) a window tile will shrink to."
+    },
+    "layout-spacing": {
+      "label": "Tile spacing",
+      "desc": "Spacing between window tiles and columns."
+    },
+    "layout-floating-position": {
+      "label": "Floating windows position"
+    },
+    "layout-show-floating": {
+      "label": "Show floating windows",
+      "auto": "Auto (only if any are floating)",
+      "always": "Always",
+      "never": "Never"
+    },
+    "layout-width-scale": {
+      "label": "Workspace width scale",
+      "desc": "Scales the per-workspace minimap width relative to the screen aspect."
+    },
+    "layout-focused-tile-color": {
+      "label": "Focused window tile color"
+    },
+    "layout-unfocused-tile-color": {
+      "label": "Other window tile color"
+    }
+  }
+}
