@@ -23,6 +23,6 @@
   "layoutTileSpacing": 1,
   "layoutFloatingPosition": "right",
   "layoutShowFloating": "auto",
-  "layoutFocusedTileColor": "tertiary",
-  "layoutUnfocusedTileColor": "none"
+  "layoutFocusedTileColor": "none",
+  "layoutUnfocusedTileColor": "secondary"
 }
